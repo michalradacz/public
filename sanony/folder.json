@@ -83,6 +83,14 @@
       "tags": [],
       "created": "2026-12-28T11:06:18.179Z",
       "updated": "2026-12-28T11:06:18.179Z"
+    },
+    {
+      "path": "Tvorba/Obrázky a grafika/AI obrázky a komixy",
+      "color": "zluta",
+      "description": "",
+      "tags": [],
+      "created": "2026-12-28T11:06:45.218Z",
+      "updated": "2026-12-28T11:06:45.218Z"
     }
   ],
   "files": [
@@ -119,6 +127,6 @@
       "size": 1780
     }
   ],
-  "updated": "2026-12-28T11:06:18.179Z",
+  "updated": "2026-12-28T11:06:45.218Z",
   "links": []
 }
